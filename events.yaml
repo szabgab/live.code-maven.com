@@ -1034,15 +1034,6 @@
 
 # -------------------------- 2026 December
 
-- date: 2026.12.01T20:00:00+02:00
-  topics:
-   - Rust
-  title: 'Cursed Rust'
-  link: https://rust.code-maven.com/cursed-rust
-  speakers: Milan Šedivý
-  register: https://luma.com/omlooqv8
-
-
 - date: 2026.12.03T10:00:00+02:00
   topics:
    - AI
@@ -1157,8 +1148,19 @@
 
 # -------------------------- 2027 January
 
+- date: 2027.01.04T20:00:00+02:00
+  topics:
+   - Rust
+  title: 'Cursed Rust'
+  link: https://rust.code-maven.com/cursed-rust
+  speakers: Milan Šedivý
+  register: https://luma.com/omlooqv8
 
-# - date: 2026.12.23T20:00:00+02:00
+
+# -------------------------- 2027 February
+
+
+# - date: 2027.01.23T20:00:00+02:00
 #   topics:
 #    - AI
 #    - Database
