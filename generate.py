@@ -79,16 +79,30 @@ def parse_event_date(date_val):
     return dt.date(), dt
 
 
+DEFAULT_TOPIC = "Code Maven"
+
+
+def topic_slug(topic):
+    """Return URL slug for a topic name."""
+    return topic.lower().replace(" ", "-")
+
+
+def format_maven_name(name):
+    """Append 'Maven' unless the name already ends with 'Maven'."""
+    return name if name.endswith("Maven") else f"{name} Maven"
+
+
 def get_event_topics(event):
     topics_val = event.get("topics")
     if isinstance(topics_val, list):
-        return topics_val
+        topics = topics_val
     elif isinstance(topics_val, str):
-        return [topics_val] if topics_val else []
+        topics = [topics_val] if topics_val else []
     elif topics_val is None:
-        return []
+        topics = []
     else:
-        return [str(topics_val)]
+        topics = [str(topics_val)]
+    return topics if topics else [DEFAULT_TOPIC]
 
 
 def partition_events(events, topic_filter=None):
@@ -156,7 +170,7 @@ def build_page(
     if topic_filter:
         topic_data = site_config["topics"].get(topic_filter) or {}
         topic_title = topic_data.get("title", topic_filter)
-        maven_name = f"{topic_title} Maven"
+        maven_name = format_maven_name(topic_title)
         raw_text = topic_data.get("text")
         topic_text = format_html_tables(md.render(str(raw_text))) if raw_text else None
     else:
@@ -174,9 +188,10 @@ def build_page(
     )
 
     if topic_filter:
+        slug = topic_slug(topic_filter)
         page_title = f"{maven_name} community online events"
-        page_url = f"/{topic_filter.lower()}.html"
-        out_filename = f"site/{topic_filter.lower()}.html"
+        page_url = f"/{slug}.html"
+        out_filename = f"site/{slug}.html"
         render_site_config = {**site_config, "title": page_title}
     else:
         page_title = "Code-Maven community online events"
@@ -399,7 +414,7 @@ def load_config():
         for field, value in DEFAULTS.items():
             if field in data:
                 if "label" not in data[field]:
-                    data[field]["label"] = f"{topic} Maven"
+                    data[field]["label"] = format_maven_name(topic)
             else:
                 print(f"No {field} for topic '{topic}'")
                 data[field] = {
@@ -710,6 +725,7 @@ def rebuild():
     # Setup Jinja2 environment
     loader = FileSystemLoader("templates")
     env = Environment(loader=loader)
+    env.filters["topic_slug"] = topic_slug
     layout_template = env.get_template("layout.html")
     index_template = env.get_template("index.html")
     past_template = env.get_template("past.html")

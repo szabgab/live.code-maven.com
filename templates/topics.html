@@ -11,7 +11,7 @@
     <tbody>
       {% for item in topics %}
         <tr>
-          <td><a href="/{{ item.name.lower() }}">{{ item.name }}</a></td>
+          <td><a href="/{{ item.name | topic_slug }}">{{ item.name }}</a></td>
           <td>{{ item.count }}</td>
         </tr>
       {% endfor %}

@@ -43,6 +43,16 @@ topics:
   Android:
   CMOS:
     text: CMOS, the Code-Maven Open Source podcast was a series of interviews with Open Source developers conducted in 2016.
+  Code Maven:
+      calendar:
+        url: https://luma.com/code-maven
+        id: cal-HdYbTQFG0qbnA4h
+      facebook:
+        url: https://www.facebook.com/CodeMavens/
+      linkedin:
+        url: https://www.linkedin.com/company/code-maven-world/
+      telegram:
+        url: https://t.me/Code_Mavens
   Database:
       calendar:
         url: https://luma.com/db-maven
