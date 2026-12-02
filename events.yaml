@@ -1156,6 +1156,14 @@
   speakers: Milan Šedivý
   register: https://luma.com/omlooqv8
 
+- date: 2027.01.06T20:00:00+02:00
+  topics:
+   - DevOps
+  title: 'Nix for Developers'
+  link: https://devops.code-maven.com/nix-for-developers
+  speakers: Oliver Davies
+  register: https://luma.com/7q210r4w
+
 - date: 2027.01.13T20:00:00+02:00
   topics:
   title: 'How to become a DDD essentialist'
