@@ -1111,15 +1111,6 @@
   speakers: David Condon
   register: https://luma.com/qnhmdcmv
 
-- date: 2026.12.17T18:00:00+02:00
-  topics:
-   - AI
-   - Rust
-  title: 'Clean Code in Rust in the agentic age'
-  link: https://rust.code-maven.com/clean-code-in-rust-in-the-agentic-age
-  speakers: Marianne L. Goldin
-  register: https://luma.com/dzlcsihv
-
 - date: 2026.12.20T10:00:00+02:00
   topics:
    - AI
