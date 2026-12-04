@@ -1155,6 +1155,14 @@
   speakers: Oliver Davies
   register: https://luma.com/7q210r4w
 
+- date: 2027.01.13T10:30:00+02:00
+  topics:
+   - AI
+  title: 'AI-Powered SDLC: From Specs to Software'
+  link: https://ai.code-maven.com/ai-powered-sdlc-from-specs-to-software
+  speakers: Aj Bajada
+  register: https://luma.com/8uvaybf3
+
 - date: 2027.01.13T20:00:00+02:00
   topics:
   title: 'How to become a DDD essentialist'
