@@ -179,3 +179,6 @@ defaults:
   telegram:
     label: Code Maven
     url: https://t.me/Code_Mavens
+  discord:
+    label: Code Maven
+    url: https://discord.gg/scZzvM5B7
