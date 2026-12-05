@@ -1,6 +1,6 @@
 # About the Code-Maven Live events
 
-At the Code Maven live events hosted by [Gabor Szabo](https://szabgab.com/) you will learn how to use various programming libraries. We cover projects in a number of pogramming languages: [Rust](/rust), Python, Zig, PHP, Ruby, JavaScript, and Perl. We cover Git/GitHub/GitLab, Docker and Linux in general. We also cover various aspects of AI. e.g. AI aided programming.
+At the Code Maven live events hosted by [Gabor Szabo](https://szabgab.com/) you will learn how to use various programming libraries. We cover projects in a number of pogramming languages such as [Rust](/rust), [Python](/python), [Zig](/zig), [PHP](/php), and [Perl](perl). We cover Git/GitHub/GitLab, Docker and Linux in general. We also cover various aspects of [AI](/ai). e.g. AI aided programming.
 
 ## Organizer
 
