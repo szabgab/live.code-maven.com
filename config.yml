@@ -14,8 +14,10 @@ nav_links:
      url: /
    - label: Past
      url: /past
-   - label: Calendars
-     url: /calendars
+   - label: East
+     url: /east
+#   - label: Calendars
+#     url: /calendars
 #   - label: Telegram
 #     url: /telegram
 #   - label: LinkedIn
