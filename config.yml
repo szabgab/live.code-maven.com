@@ -164,3 +164,18 @@ topics:
 
 redirect:
   databases: database
+
+defaults:
+  calendar:
+    label: Code Maven
+    url: https://luma.com/code-maven
+    id: cal-HdYbTQFG0qbnA4h
+  facebook:
+    label: Code Maven
+    url: https://www.facebook.com/CodeMavens/
+  linkedin:
+    label: Code Maven
+    url: https://www.linkedin.com/company/code-maven-world/
+  telegram:
+    label: Code Maven
+    url: https://t.me/Code_Mavens

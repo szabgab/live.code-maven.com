@@ -399,30 +399,20 @@ def load_config():
         with open(config_path, "r", encoding="utf-8") as f:
             site_config = yaml.safe_load(f)
 
+    defaults = site_config.get("defaults") or {}
+
     for topic, data in site_config["topics"].items():
         if data is None:
             print(f"No data for topic '{topic}'")
             continue
 
-        DEFAULTS = {
-            "calendar": "https://luma.com/code-maven",
-            "facebook": "https://www.facebook.com/CodeMavens/",
-            "linkedin": "https://www.linkedin.com/company/code-maven-world/",
-            "telegram": "https://t.me/Code_Mavens",
-        }
-
-        for field, value in DEFAULTS.items():
+        for field, value in defaults.items():
             if field in data:
                 if "label" not in data[field]:
                     data[field]["label"] = format_maven_name(topic)
             else:
                 print(f"No {field} for topic '{topic}'")
-                data[field] = {
-                    "label": "Code Maven",
-                    "url": value,
-                }
-                if field == "calendar":
-                    data[field]["id"] = "cal-HdYbTQFG0qbnA4h"
+                data[field] = dict(value)
 
     return site_config
 
