@@ -187,7 +187,7 @@ def build_page(
         raw_text = topic_data.get("text")
         topic_text = format_html_tables(md.render(str(raw_text))) if raw_text else None
     else:
-        topic_data = None
+        topic_data = site_config.get("defaults") or {}
         maven_name = "Code-Maven"
         topic_text = None
 
