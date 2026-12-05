@@ -1,0 +1,27 @@
+<h1 class="title">Code-Maven East</h1>
+
+<div class="content">
+  <p>Online events suitable (in time) to people living on the Eastern Hemisphere.</p>
+
+  <p>Starting roughly at</p>
+  <ul>
+    <li>20:00 in Auckland</li>
+    <li>9:00 (in August) and 7:00 (in December) in London</li>
+  </ul>
+
+  <p>If you are interested in such events, follow the <a href="https://luma.com/code-maven-east">Code Maven East calendar</a>.</p>
+
+  <p>If you know other online events taking place during that time-period, submit it to the calendar.</p>
+
+  <p>If you'd like to give a presentation during that time-period, talk to me.</p>
+
+  <p><a href="https://szabgab.com/">Gabor Szabo</a> - on <a href="https://www.linkedin.com/in/szabgab/">LinkedIn</a></p>
+</div>
+
+<h2 class="title is-4 mt-5">Schedule</h2>
+
+{% if schedule_events %}
+  {% include "schedule_events.html" %}
+{% else %}
+  <p>Currently there are no planned events in this time-period. If you'd like to give a presentation look at the <a href="/cfp">CFP</a> to understand what is needed and discuss it with Gabor.</p>
+{% endif %}

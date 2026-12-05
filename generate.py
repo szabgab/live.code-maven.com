@@ -80,6 +80,17 @@ def parse_event_date(date_val):
 
 
 DEFAULT_TOPIC = "Code Maven"
+EAST_START_HOUR = 8
+EAST_END_HOUR = 12
+
+
+def is_within_hours(event_dt, start_hour, end_hour):
+    """Return True if event_dt falls within [start_hour, end_hour]."""
+    if start_hour is not None and (event_dt is None or event_dt.hour < start_hour):
+        return False
+    if end_hour is not None and (event_dt is None or event_dt.hour > end_hour):
+        return False
+    return True
 
 
 def topic_slug(topic):
@@ -105,7 +116,7 @@ def get_event_topics(event):
     return topics if topics else [DEFAULT_TOPIC]
 
 
-def partition_events(events, topic_filter=None):
+def partition_events(events, topic_filter=None, start_hour=None, end_hour=None):
     schedule_events = []
     earlier_events = []
 
@@ -124,6 +135,8 @@ def partition_events(events, topic_filter=None):
         event_date, event_dt = parse_event_date(date_val)
 
         if event_date >= current_date:
+            if not is_within_hours(event_dt, start_hour, end_hour):
+                continue
             display_date = event_dt.strftime("%Y.%m.%d %H:%M%z")
             iso_date = event_dt.isoformat()
             target_list = schedule_events
@@ -291,6 +304,22 @@ def generate_links_page(
         url=url,
         content=html_content,
         out_path=out_path,
+    )
+
+
+def generate_east_page(template, layout_template, site_config, events):
+    """Render the Code-Maven East page with future events in the East time window."""
+    schedule_events, _ = partition_events(
+        events, start_hour=EAST_START_HOUR, end_hour=EAST_END_HOUR
+    )
+    east_html_content = template.render(schedule_events=schedule_events)
+    render_and_write_page(
+        layout_template=layout_template,
+        site_config=site_config,
+        title="Code-Maven East",
+        url="/east",
+        content=east_html_content,
+        out_path="site/east.html",
     )
 
 
@@ -545,9 +574,7 @@ def get_future_local_events(events, current_date, start_hour=None, end_hour=None
         event_date, event_dt = parse_event_date(date_val)
         if event_date < current_date:
             continue
-        if start_hour is not None and (event_dt is None or event_dt.hour < start_hour):
-            continue
-        if end_hour is not None and (event_dt is None or event_dt.hour > end_hour):
+        if not is_within_hours(event_dt, start_hour, end_hour):
             continue
         register = event.get("register")
         title = event.get("title", "")
@@ -708,7 +735,11 @@ def rebuild():
     verify_topics_and_their_casings(site_config, events)
     verify_luma_calendar(events, "code-maven", "cal-HdYbTQFG0qbnA4h")
     verify_luma_calendar(
-        events, "code-maven-east", "cal-RuSzE7lTx5303F9", start_hour=8, end_hour=12
+        events,
+        "code-maven-east",
+        "cal-RuSzE7lTx5303F9",
+        start_hour=EAST_START_HOUR,
+        end_hour=EAST_END_HOUR,
     )
     verify_topic_calendars(site_config, events)
 
@@ -724,6 +755,7 @@ def rebuild():
     telegram_template = env.get_template("telegram.html")
     calendars_template = env.get_template("calendars.html")
     topics_template = env.get_template("topics.html")
+    east_template = env.get_template("east.html")
 
     md = MarkdownIt("gfm-like")
 
@@ -812,6 +844,14 @@ def rebuild():
         events=events,
     )
 
+    # Render site/east.html
+    generate_east_page(
+        template=east_template,
+        layout_template=layout_template,
+        site_config=site_config,
+        events=events,
+    )
+
     generate_redirects(site_config)
 
     compile_style_scss()
@@ -826,7 +866,7 @@ def rebuild():
     generate_future_events(events)
 
     print(
-        f"Successfully rebuilt site/index.html, site/past.html, {', '.join(generated_pages)}, site/linkedin.html, site/facebook.html, site/telegram.html, site/calendars.html, site/topics.html, site/future.md, and site/assets/css/style.css"
+        f"Successfully rebuilt site/index.html, site/past.html, {', '.join(generated_pages)}, site/linkedin.html, site/facebook.html, site/telegram.html, site/calendars.html, site/topics.html, site/east.html, site/future.md, and site/assets/css/style.css"
     )
 
 
