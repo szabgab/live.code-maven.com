@@ -1179,6 +1179,16 @@
   speakers: Noam Morey
   register: https://luma.com/uc9zi72k
 
+
+- date: 2027.01.21T10:00:00+02:00
+  topics:
+   - AI
+   - Python
+  title: 'Building Durable Agents and Agentic Workflows in Python'
+  link: https://python.code-maven.com/building-durable-agents-and-agentic-workflows-in-python
+  speakers: Tamir Dresher
+  register: https://luma.com/zhrtmvfr
+
 # -------------------------- 2027 February
 
 
