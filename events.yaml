@@ -1170,6 +1170,15 @@
   speakers: Sebastian Feldmann
   register: https://luma.com/r39tbfgj
 
+- date: 2027.01.20T18:00:00+02:00
+  topics:
+   - Database
+   - Python
+  title: 'How to make database schema changes painless'
+  link: https://db.code-maven.com/how-to-make-database-schema-changes-painless
+  speakers: Noam Morey
+  register: https://luma.com/uc9zi72k
+
 # -------------------------- 2027 February
 
 
