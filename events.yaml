@@ -1155,6 +1155,14 @@
   speakers: Oliver Davies
   register: https://luma.com/7q210r4w
 
+- date: 2027.01.07T18:00:00+02:00
+  topics:
+   - AI
+  title: 'Turning Lights in the Dark: Harness Engineering, Verification & Missing Evidence Layer'
+  link: https://ai.code-maven.com/turning-lights-in-the-dark-harness-engineering-verification-missing-evidence-layer
+  speakers: Doron Tsur
+  register: https://luma.com/gqdhe5d7
+
 - date: 2027.01.13T10:30:00+02:00
   topics:
    - AI
