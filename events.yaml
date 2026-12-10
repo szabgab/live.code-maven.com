@@ -1069,15 +1069,6 @@
   register: https://luma.com/kt4bs294
 
 
-- date: 2026.12.10T20:00:00+02:00
-  topics:
-   - Database
-   - Postgres
-  title: 'Global Replication with Postgres'
-  link: https://db.code-maven.com/global-replication-with-postgres
-  speakers: Sanketh Balakrishna, Maxim Briskin
-  register: https://luma.com/i9to1xc3
-
 - date: 2026.12.13T10:00:00+02:00
   topics:
    - Zig
@@ -1177,6 +1168,15 @@
   link: https://code-maven.com/how-to-become-a-ddd-essentialist
   speakers: Sebastian Feldmann
   register: https://luma.com/r39tbfgj
+
+- date: 2027.01.14T20:00:00+02:00
+  topics:
+   - Database
+   - Postgres
+  title: 'Global Replication with Postgres'
+  link: https://db.code-maven.com/global-replication-with-postgres
+  speakers: Sanketh Balakrishna, Maxim Briskin
+  register: https://luma.com/i9to1xc3
 
 - date: 2027.01.20T18:00:00+02:00
   topics:
