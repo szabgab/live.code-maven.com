@@ -1138,6 +1138,14 @@
   speakers: Milan Šedivý
   register: https://luma.com/omlooqv8
 
+- date: 2027.01.05T18:00:00+02:00
+  topics:
+   - Rust
+  title: 'ComChan: A Blazingly Fast serial monitor with a plotter TUI written in Rust'
+  link: https://rust.code-maven.com/comchan-a-blazingly-fast-serial-monitor-with-a-plotter-tui-written-in-rust
+  speakers: Vaishnav Sabari Girish
+  register: https://luma.com/hzqn09bv
+
 - date: 2027.01.06T20:00:00+02:00
   topics:
    - DevOps
