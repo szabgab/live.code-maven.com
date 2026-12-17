@@ -42,7 +42,9 @@ There are various types of events.
 ## Message
 
 Every event starts with a round of introduction where the participants can say a few words about themselves and the speaker can ask questions to get familiar with the background of the audience.
+
 Then we have the presentation which we record. I like to encourage the participants to ask questions. The speaker can decide if these should be in writing or vocal and the speaker can decided when to answer them.
+
 After we finish the recording people can stay on for more off-the-record conversation.
 
 
