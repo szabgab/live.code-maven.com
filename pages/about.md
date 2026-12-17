@@ -1,6 +1,6 @@
 # About the Code-Maven Live events
 
-At the Code Maven live events hosted by [Gabor Szabo](https://szabgab.com/) you will learn how to use various programming libraries. We cover projects in a number of pogramming languages such as [Rust](/rust), [Python](/python), [Zig](/zig), [PHP](/php), and [Perl](perl). We cover Git/GitHub/GitLab, Docker and Linux in general. We also cover various aspects of [AI](/ai). e.g. AI aided programming.
+At the Code Maven live events hosted by [Gabor Szabo](https://szabgab.com/) you will learn how to use various programming libraries. We cover projects in a number of programming languages such as [Rust](/rust), [Python](/python), [Zig](/zig), [PHP](/php), and [Perl](perl). We cover Git/GitHub/GitLab, Docker and Linux in general. We also cover various aspects of [AI](/ai). e.g. AI aided programming.
 
 ## Organizer
 
@@ -24,7 +24,7 @@ There are various types of events.
 ## Overview for the speakers
 
 * Each event has one presentation and thus usually one guest speaker.
-* Presentations are usually somewhere between 20-60 min long thogh if the topic requires more time we can have a longer session up to 2 hours or we can have multiple sessions.
+* Presentations are usually somewhere between 20-60 min long though if the topic requires more time we can have a longer session up to 2 hours or we can have multiple sessions.
 * Workshops are usually 1-2 hours long.
 * The audience can comment and ask questions via chat.
 * Presentations are recorded and published on [YouTube](https://www.youtube.com/@CodeMaven).
@@ -33,10 +33,16 @@ There are various types of events.
 ## Schedule
 
 * We don't have a fixed schedule for the events. Whenever you (the guest) and me (Gabor, the host) can agree on a date and time, that's when we'll have the meeting.
-* I prefer to schedule at least 2 weaks ahead, but 1-2 months is also fine. That allows for the promotion of the event and for people to save the date.
+* I prefer to schedule at least 2 weeks ahead, but 1-2 months is also fine. That allows for the promotion of the event and for people to save the date.
 
 * Time-wise we usually have our sessions between 8:00 (8 am) UTC and 18:00 (6 pm) UTC.
 * The eastern session should start at a time that is no later that 20:00 in New Zealand. Starting at 8:00 UTC allows people from New Zealand, Australia, Japan, etc. all of Asia, the Middle-East, Europe, and Africa to attend.
 * The western session should start at a time that is 8:00 am (or later) in California. Starting at 16:00-18:00 UTC allows people from the the Middle-East, Europe, Africa, and all of the Americas to attend.
+
+## Message
+
+Every event starts with a round of introduction where the participants can say a few words about themselves and the speaker can ask questions to get familiar with the background of the audience.
+Then we have the presentation which we record. I like to encourage the participants to ask questions. The speaker can decide if these should be in writing or vocal and the speaker can decided when to answer them.
+After we finish the recording people can stay on for more off-the-record conversation.
 
 
