@@ -11,4 +11,4 @@
 ## Links
 
 * [Planned Code Maven events](https://live.code-maven.com/)
-
+* Permalink
