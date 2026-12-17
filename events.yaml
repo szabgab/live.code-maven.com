@@ -1195,7 +1195,6 @@
   speakers: Noam Morey
   register: https://luma.com/uc9zi72k
 
-
 - date: 2027.01.21T10:00:00+02:00
   topics:
    - AI
@@ -1205,7 +1204,18 @@
   speakers: Tamir Dresher
   register: https://luma.com/zhrtmvfr
 
+- date: 2027.01.21T20:00:00+02:00
+  topics:
+   - Rust
+  title: 'Writing Cryptographic Applications in Rust'
+  link: https://rust.code-maven.com/writing-cryptographic-applications-in-rust
+  speakers: Shachar Langbeheim
+  register: https://luma.com/eg2a9p5s
+
+
 # -------------------------- 2027 February
+
+# -------------------------- 2027 March
 
 
 # - date: 2027.01.23T20:00:00+02:00
