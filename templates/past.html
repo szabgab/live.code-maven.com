@@ -1,3 +1,8 @@
+{% if not topic_filter %}
+  <div class="mb-4">
+    {% include "social_buttons.html" %}
+  </div>
+{% endif %}
 {% if earlier_events %}
 <!-- Desktop/Tablet Table view -->
 <div class="table-container is-hidden-mobile">

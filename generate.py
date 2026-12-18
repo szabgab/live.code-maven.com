@@ -215,6 +215,7 @@ def build_page(
         if past_template is not None:
             past_html_content = past_template.render(
                 earlier_events=earlier_events,
+                topic_data=topic_data,
             )
             render_and_write_page(
                 layout_template=layout_template,
@@ -312,7 +313,18 @@ def generate_east_page(template, layout_template, site_config, events):
     schedule_events, _ = partition_events(
         events, start_hour=EAST_START_HOUR, end_hour=EAST_END_HOUR
     )
-    east_html_content = template.render(schedule_events=schedule_events)
+    defaults = site_config.get("defaults") or {}
+    east_topic_data = {
+        **defaults,
+        "calendar": {
+            "label": "Code Maven East",
+            "url": "https://luma.com/code-maven-east",
+        },
+    }
+    east_html_content = template.render(
+        schedule_events=schedule_events,
+        topic_data=east_topic_data,
+    )
     render_and_write_page(
         layout_template=layout_template,
         site_config=site_config,
