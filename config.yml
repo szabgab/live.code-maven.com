@@ -183,3 +183,6 @@ defaults:
   discord:
     label: Code Maven
     url: https://discord.gg/scZzvM5B7
+  zulip:
+    label: Code Maven
+    url: https://osdc.zulipchat.com/

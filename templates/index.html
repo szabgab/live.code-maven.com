@@ -54,6 +54,14 @@ Off the record.
         Discord
       </a>
     {% endif %}
+    {% if topic_data.zulip %}
+      <a class="button is-rounded is-link is-outlined" href="{{ topic_data.zulip.url }}" target="_blank" rel="noopener noreferrer">
+        <svg class="mr-2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#6492fe" width="16" height="16">
+          <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.217 16.5H6.783a.75.75 0 0 1-.573-1.234l6.387-7.516H7.25a.75.75 0 0 1 0-1.5h9.967a.75.75 0 0 1 .573 1.234L11.403 15h5.814a.75.75 0 0 1 0 1.5z"/>
+        </svg>
+        Zulip
+      </a>
+    {% endif %}
   </div>
 {% endif %}
 
