@@ -33,6 +33,14 @@ nav_links:
    - label: About
      url: /about
 
+social_buttons:
+  calendar: true
+  linkedin: true
+  facebook: false
+  telegram: true
+  discord: true
+  zulip: true
+
 
 topics:
   AI:

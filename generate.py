@@ -191,6 +191,8 @@ def build_page(
         maven_name = "Code-Maven"
         topic_text = None
 
+    social_buttons = site_config.get("social_buttons") or {}
+
     html_content = template.render(
         schedule_events=schedule_events,
         earlier_events=earlier_events if topic_filter else [],
@@ -198,6 +200,7 @@ def build_page(
         maven_name=maven_name,
         topic_data=topic_data,
         topic_text=topic_text,
+        social_buttons=social_buttons,
     )
 
     if topic_filter:
@@ -216,6 +219,7 @@ def build_page(
             past_html_content = past_template.render(
                 earlier_events=earlier_events,
                 topic_data=topic_data,
+                social_buttons=social_buttons,
             )
             render_and_write_page(
                 layout_template=layout_template,
@@ -324,6 +328,7 @@ def generate_east_page(template, layout_template, site_config, events):
     east_html_content = template.render(
         schedule_events=schedule_events,
         topic_data=east_topic_data,
+        social_buttons=site_config.get("social_buttons") or {},
     )
     render_and_write_page(
         layout_template=layout_template,
